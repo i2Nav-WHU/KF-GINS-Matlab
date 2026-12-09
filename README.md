@@ -124,20 +124,20 @@ For the formats of IMU files, GNSS position files, reference truth files, genera
 
 - GNSS position/velocity file format:
 
-| Column | Description                    | Unit    |
-| ------ | ------------------------------ | ------- |
-| 1      | GNSS time of week              | $s$   |
-| 2      | Latitude                       | $rad$ |
-| 3      | Longitude                      | $rad$ |
-| 4      | Ellipsoidal height             | $m$   |
-| 5~7    | Position STD (North-East-Down) | $m$   |
-| 8~10   | Velocity (North-East-Down)     | $m/s$ |
-| 11~13  | Velocity STD (North-East-Down) | $m/s$ |
+| Column | Description                    | Unit   |
+| ------ | ------------------------------ | ------ |
+| 1      | GNSS time of week              | $s$    |
+| 2      | Latitude                       | $deg$  |
+| 3      | Longitude                      | $de g$ |
+| 4      | Ellipsoidal height             | $m$    |
+| 5~7    | Position STD (North-East-Down) | $m$    |
+| 8~10   | Velocity (North-East-Down)     | $m/s$  |
+| 11~13  | Velocity STD (North-East-Down) | $m/s$  |
 
 - ODO file format:
 
-| Column | Description       | Unit    |
-| ------ | ----------------- | ------- |
+| Column | Description       | Unit  |
+| ------ | ----------------- | ----- |
 | 1      | GNSS time of week | $s$   |
 | 2      | ODO velocity      | $m/s$ |
 
